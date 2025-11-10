@@ -1,0 +1,66 @@
+/* styles.css */
+
+/* --- Basic Navbar Styling --- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #0a3d62;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+nav a:hover {
+  background-color: #3c6382;
+}
+
+/* --- Dropdown Container --- */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* --- Dropdown Menu --- */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #1e3799;
+  min-width: 180px;
+  z-index: 1;
+  border-radius: 6px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 10px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #4a69bd;
+}
+
+/* --- Show Dropdown on Hover --- */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* --- For Better Layout --- */
+.nav-links {
+  display: flex;
+  gap: 10px;
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nurture Connect | Homes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <style>
+     @media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+  section {
+    padding: 1rem;
+  }
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+  header h1 {
+    font-size: 1.4rem;
+  }
+}
+
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #e0f2fe, #ffffff);
+      color: #1e293b;
+    }
+    header, footer {
+      background: #f0f9ff;
+      padding: 1.5rem 2rem;
+      text-align: center;
+    }
+    header h1 {
+      color: #0284c7;
+      font-weight: 800;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #0369a1;
+      font-weight: 600;
+    }
+    section {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 1rem 2rem;
+    }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 1rem;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Nurture Connect</h1>
+  <nav class="bg-blue-100 py-4 shadow-sm">
+  <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-6 text-blue-700 font-medium text-lg relative">
+    
+    <!-- Always visible links -->
+    <a href="index.html" class="hover:text-blue-900 transition-colors duration-200">Home</a>
+    <a href="homes.html" class="hover:text-blue-900 transition-colors duration-200">Homes</a>
+    <a href="howitworks.html" class="hover:text-blue-900 transition-colors duration-200">How It Works</a>
+
+    <!-- Dropdown Menu -->
+    <div class="group relative">
+      <button class="hover:text-blue-900 transition-colors duration-200 flex items-center gap-1">
+        More ▾
+      </button>
+      <!-- Dropdown content -->
+      <div class="absolute hidden group-hover:block bg-blue-100 mt-2 rounded shadow-lg min-w-[200px] z-10">
+        <a href="partners.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">Partners</a>
+        <a href="aboutus.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">About</a>
+        <a href="contacts.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">Contact</a>
+        <a href="privacy.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">Privacy</a>
+        <a href="terms and conditions.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">Terms & Conditions</a>
+        <a href="testimonial.html" class="block px-4 py-2 hover:bg-blue-200 transition-colors">Testimonials</a>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+</header>
+
+<section>
+  <h2>Our Featured Senior & Patient Homes</h2>
+  <p>Discover homes that offer specialized care, compassion, and comfort.</p>
+  <div class="card-grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=60" alt="Tranquil Haven Home">
+      <h3>Tranquil Haven</h3>
+      <p>Monthly Stay: $2,800 | Rating: ⭐⭐⭐⭐☆</p>
+      <p>24-hour medical support and therapy programs for elderly patients.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1606248897732-2dbdb34c7c9b?auto=format&fit=crop&w=800&q=60" alt="Golden Meadow">
+      <h3>Golden Meadow</h3>
+      <p>Monthly Stay: $3,200 | Rating: ⭐⭐⭐⭐⭐</p>
+      <p>Luxurious retirement community offering wellness and fitness programs.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=60" alt="Blue Horizon Home">
+      <h3>Blue Horizon</h3>
+      <p>Monthly Stay: $2,500 | Rating: ⭐⭐⭐⭐☆</p>
+      <p>Ideal for post-surgery recovery and rehabilitation in serene surroundings.</p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2025 Nurture Connect | Connecting hearts through care</footer>
+</body>
+</html>
