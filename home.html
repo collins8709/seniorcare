@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nurture Connect | Compassionate Care Homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      background: linear-gradient(to bottom, #e0f2fe, #ffffff);
+      color: #1e293b;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    header h1 {
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+    nav a {
+      margin-left: 1rem;
+      text-decoration: none;
+      color: #1e293b;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      max-width: 1200px;
+      margin: auto;
+      padding: 3rem 2rem;
+      gap: 2rem;
+      align-items: center;
+    }
+    .hero h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #475569;
+    }
+    .hero form {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+    }
+    .hero input {
+      flex: 1;
+      padding: 0.8rem 1rem;
+      border: 1px solid #bae6fd;
+      border-radius: 6px;
+    }
+    .hero button {
+      padding: 0.8rem 1.2rem;
+      background: #0284c7;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .hero button:hover {
+      background: #0369a1;
+    }
+    section {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 2rem;
+    }
+    .how-it-works, .homes, .testimonials {
+      background: #f0f9ff;
+      border-radius: 12px;
+      padding: 2rem;
+    }
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 1rem;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .step {
+      background: white;
+      border-radius: 8px;
+      padding: 1rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .step h4 {
+      color: #0284c7;
+      margin-bottom: 0.5rem;
+    }
+    .homes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .home-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .home-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    blockquote {
+      background: white;
+      border-left: 4px solid #0284c7;
+      padding: 1rem;
+      border-radius: 6px;
+      font-style: italic;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #f0f9ff;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nurture Connect</h1>
+    <nav>
+      <a href="#how">How it Works</a>
+      <a href="#homes">Homes</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h2>Connecting Seniors and Patients to Compassionate Care Homes</h2>
+      <p>Find trusted, comfortable homes where care meets compassion. Search by location, need, or amenities — we'll handle the rest.</p>
+      <form>
+        <input type="text" placeholder="Enter city or care type..." />
+        <button>Find a Home</button>
+      </form>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1584467735871-1b6d7cb6d7c9?auto=format&fit=crop&w=800&q=60" alt="Caregiver with senior" style="width:100%; border-radius:10px;">
+    </div>
+  </section>
+
+  <section id="how" class="how-it-works">
+    <h3 class="section-title">How it Works</h3>
+    <div class="steps">
+      <div class="step">
+        <h4>1. Search</h4>
+        <p>Filter by location, care type, and amenities.</p>
+      </div>
+      <div class="step">
+        <h4>2. Connect</h4>
+        <p>Reach out to care homes directly through the platform.</p>
+      </div>
+      <div class="step">
+        <h4>3. Receive Care</h4>
+        <p>Choose the right home and move forward confidently.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="homes" class="homes">
+    <h3 class="section-title">Featured Care Homes</h3>
+    <div class="homes-grid">
+      <div class="home-card">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=60" alt="Blue Haven Care Home">
+        <h4>Blue Haven Care Home</h4>
+        <p>Family-like environment with 24/7 skilled nursing.</p>
+      </div>
+      <div class="home-card">
+        <img src="https://images.unsplash.com/photo-1606248897732-2dbdb34c7c9b?auto=format&fit=crop&w=800&q=60" alt="Tranquil Gardens">
+        <h4>Tranquil Gardens</h4>
+        <p>Holistic care focused on mobility & wellness.</p>
+      </div>
+      <div class="home-card">
+        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=60" alt="Sunrise Assisted Living">
+        <h4>Sunrise Assisted Living</h4>
+        <p>Comfortable rooms and personalized care plans.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <h3 class="section-title">What Families Say</h3>
+    <div class="testimonials-grid">
+      <blockquote>
+        “Nurture Connect helped us find a home that treated my father like family. The transition was smooth and staff are wonderful.”
+        <footer>— Grace N., Daughter of Resident</footer>
+      </blockquote>
+      <blockquote>
+        “I found friendly carers and a calm place to recover after surgery. Highly recommended.”
+        <footer>— Samuel O., Patient</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Nurture Connect — All rights reserved
+  </footer>
+</body>
+</html>
